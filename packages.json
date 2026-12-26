@@ -36,5 +36,9 @@
   {
     "package": "kpp2019",
     "url": "https://github.com/damurka/kpp2019"
+  },
+  {
+    "package": "docly",
+    "url": "https://github.com/damurka/docly-r"
   }
 ]

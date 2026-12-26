@@ -14,6 +14,7 @@ here.
 | cd2030.pooled | [damurka/cd2030.pooled](https://github.com/damurka/cd2030.pooled) | the Pooled app |
 | khisr | [damurka/khisr](https://github.com/damurka/khisr) | an R client to retrieve data from DHIS2 |
 | kpp2019 | [damurka/kpp2019](https://github.com/damurka/kpp2019) | Kenya population projections 2019 |
+| docly | [damurka/docly-r](https://github.com/damurka/docly-r) | documentation sites from R packages, OpenAPI documents and Markdown |
 
 How the Countdown packages fit together and how a release reaches DataSuite users:
 [countdown-analytics/docs/ARCHITECTURE.md](https://github.com/damurka/countdown-analytics/blob/main/docs/ARCHITECTURE.md).
